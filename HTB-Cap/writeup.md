@@ -3,21 +3,15 @@
 
 https://app.hackthebox.com/machines/Cap
 
-Guillermo Acquistapace, 16/12/2026
-
 ## Objetivo
 
 Cap es una máquina Linux de dificultad fácil que expone un panel web de seguridad con capturas de tráfico. El objetivo es aprovechar un fallo de control de acceso para descargar la captura de otro usuario, obtener credenciales, entrar al sistema y escalar privilegios hasta root para leer las dos flags.
 
 ## Paso a paso
 
-Arranqué con la máquina ya levantada en Hack The Box y la VPN conectada. La IP asignada era 10.129.238.249. Primero hice un ping de tres paquetes para confirmar que respondía.
+Primero, se realizó un escaneo con nmap sobre los mil puertos TCP más comunes. Aparecieron tres puertos abiertos: 21, 22 y 80.
 
-![Imagen 1](1.png)
-
-Con la máquina respondiendo, escaneé los mil puertos TCP más comunes. Usé `-Pn` para que Nmap no dependiera del descubrimiento por ping y asumiera que el host estaba arriba. Aparecieron tres puertos abiertos: 21, 22 y 80.
-
-Después agregué detección de versiones con `-sV` y amplié el rango a los primeros 10000 puertos. Corrí `nmap -Pn 10.129.238.249` y después `sudo nmap -Pn -sV -p-10000 10.129.238.249`. El puerto 21 corría vsftpd 3.0.3, el 22 OpenSSH 8.2p1 Ubuntu y el 80 Gunicorn.
+Después, con detección de versiones y ampliando el rango a los primeros 10000 puertos. Corrí `nmap -Pn 10.129.238.249` y después `sudo nmap -Pn -sV -p-10000 10.129.238.249`. El puerto 21 corría vsftpd 3.0.3, el 22 OpenSSH 8.2p1 Ubuntu y el 80 Gunicorn.
 
 ![Imagen 2](2.png)
 

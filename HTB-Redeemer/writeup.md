@@ -1,9 +1,6 @@
 # Redeemer
-*HackTheBox*: Machine Redeemer, Very Easy, Linux
 
-https://app.hackthebox.com/machines/Redeemer
-
-Guillermo Acquistapace, 18/12/2026
+## https://app.hackthebox.com/machines/Redeemer
 
 ## Objetivo
 
