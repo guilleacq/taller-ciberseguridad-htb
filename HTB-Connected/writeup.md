@@ -1,5 +1,7 @@
 # Connected
 
+## https://app.hackthebox.com/machines/Connected
+
 Al acceder a la página se observa la versión de freePBX utilizada
 
 ![Screenshot 2026-12-15 at 18.16.30.png](connected/Screenshot_2026-12-15_at_18.16.30.png)
